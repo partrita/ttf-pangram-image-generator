@@ -1,5 +1,8 @@
 # pangram-font-renderer
 
+[![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/downloads/)
+[![License](https://img.shields.io/github/license/partrita/ttf-pangram-image-generator.svg)](https://github.com/partrita/ttf-pangram-image-generator/blob/main/LICENSE)
+
 ![](data/output/image_JBD2-Regular.png)
 
 주어진 TTF 파일을 자동으로 불러와 팬그램(예: "The quick brown fox jumps over the lazy dog") 내용을 이미지로 저장하는 프로그램
